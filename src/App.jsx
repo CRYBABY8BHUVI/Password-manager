@@ -1,6 +1,6 @@
 import './App.css'
 import Navbar from './Components/Navbar'
-import Manager from './Components/manager'
+import Manager from './Components/Manager'
 function App() {
 
   return (
