@@ -19,6 +19,7 @@ const Navbar = () => {
                 <a className='hover:font-bold' href="/contact">
                     Contact
                 </a>
+                <a className='hover:font-bold' href="https://github.com/CRYBABY8BHUVI/Password-manager">Github</a>
             </li>
         </ul>
     </nav>
